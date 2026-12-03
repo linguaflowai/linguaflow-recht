@@ -1,3 +1,31 @@
+# Datenschutzerklärung MarketingOS AI
+
+Stand: 03.12.2026
+
+## 1. Verantwortlicher
+
+Guido Liebschwager<br>
+In der Tiefschley 6<br>
+41517 Grevenbroich, Deutschland<br>
+E-Mail: linguaflowai@gmail.com
+
+## 2. Grundprinzip
+
+MarketingOS AI betreibt keinen eigenen Server. Ich als Entwickler erhalte keine Projektdaten, keine Screenshots, keine generierten Videos oder Texte und keine API-Schlüssel. Alle Daten, die in der App entstehen, bleiben auf deinem Gerät.
+
+## 3. Mindestalter
+
+Die App richtet sich nur an Personen ab 18 Jahren. Google verlangt für die Nutzung seiner Gemini-API, die du mit deinem eigenen Schlüssel nutzt, ein Mindestalter von 18 Jahren.
+
+## 4. Daten, die nur auf deinem Gerät liegen
+
+- Dein API-Schlüssel (nur lokal über Expo SecureStore auf deinem Gerät gespeichert, nicht in der Android-Sicherung)
+- Gewählte App-Sprache und Darstellung (Dunkel, Hell, System)
+- Angelegte Markenprofile, Videoprojekte, Szenentexte und TikTok-Entwürfe
+- Verknüpfungen zu den von dir freigegebenen Screenshot- und Banner-Ordnern sowie lokal gerenderte Videodateien
+
+Du kannst diese Daten jederzeit löschen, indem du Projekte oder Marken in der App entfernst, die App-Daten löschst oder die App deinstallierst.
+
 ## 5. Übermittlung an KI-Dienste
 
 Für die Analyse von App-Screenshots, die Erstellung von Szenentexten sowie für TikTok-Beschreibungen und Hashtags sendet die App Anfragen direkt von deinem Gerät mit deinem eigenen Schlüssel an:
