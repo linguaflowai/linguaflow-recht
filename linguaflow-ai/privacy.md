@@ -1,6 +1,6 @@
 # Privacy Policy LinguaFlow AI
 
-Last updated: 23 November 2026
+Last updated: 26 December 2026
 
 This is an English translation of the German privacy policy (Datenschutzerklärung). If the two versions differ, the German version prevails.
 
@@ -13,7 +13,7 @@ Email: linguaflowai@gmail.com
 
 ## 2. Basic principle
 
-LinguaFlow AI does not operate its own server. As the developer, I receive no learning data, no inputs, no voice recordings and no API keys. All data created in the app is stored on your device.
+LinguaFlow AI does not operate its own server. As the developer, I receive no learning data, no inputs, no voice recordings and no API keys. The only exception is reports that you send yourself (see section 6). All data created in the app is stored on your device unless this policy describes otherwise.
 
 ## 3. Minimum age
 
@@ -51,22 +51,39 @@ Therefore, please do not record anything private in voice recordings and do not 
 
 Legal basis: Art. 6(1)(b) GDPR (provision of the function you have chosen).
 
-## 6. Purchases via Google Play
+## 6. Reporting content
+
+You can report content in the app, for example incorrect or inappropriate AI responses. When you send a report, the following information is transmitted to a Google Form whose responses I receive:
+
+- the reported text as displayed
+- the area of the app
+- the learning language
+- the app version
+
+The displayed text may also contain information that you entered yourself. Therefore, please do not report content containing personal or confidential information. No report is transmitted unless you send it.
+
+The form is provided by Google. In the process, Google receives technical connection data such as your IP address and the time of the report. Google may process data outside the EU, including in the USA.
+
+I use the reports only to check errors and inappropriate content and to improve the app. I delete them once they have been dealt with, after 12 months at the latest.
+
+Legal basis: Art. 6(1)(f) GDPR (my legitimate interest in detecting and fixing incorrect and inappropriate content).
+
+## 7. Purchases via Google Play
 
 Unlocking further languages is handled through Google Play Billing. Payment data is processed solely by Google. I do not receive any payment data, only the confirmation that a purchase has been made.
 
-## 7. Android backup
+## 8. Android backup
 
 If automatic Android backup is active, settings and learning progress may be backed up via your Google account. The API key is not backed up.
 
-## 8. No advertising, no tracking
+## 9. No advertising, no tracking
 
 The app contains no advertising and no analytics or tracking services. Google provides me, as the developer, with aggregated statistics through the Play Console (for example installations and crash rates). Google collects these itself; I receive no information about individual people from them.
 
-## 9. Your rights
+## 10. Your rights
 
-You have the right of access, rectification, erasure, restriction of processing, data portability and objection, as well as the right to lodge a complaint with a supervisory authority. Since I do not store any personal data about you myself, these rights relate mainly to the providers named above.
+You have the right of access, rectification, erasure, restriction of processing, data portability and objection, as well as the right to lodge a complaint with a supervisory authority. Apart from the reports under section 6, I do not store any data about you myself, so these rights relate mainly to the providers named above. The reports contain neither your name nor your email address, so I usually cannot link them to you.
 
-## 10. Changes
+## 11. Changes
 
 This policy may be updated if the app changes. The version most recently published applies.
