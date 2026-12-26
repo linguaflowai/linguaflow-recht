@@ -1,6 +1,6 @@
 # Datenschutzerklärung LinguaFlow AI
 
-Stand: 23.11.2026
+Stand: 26.12.2026
 
 ## 1. Verantwortlicher
 
@@ -11,7 +11,7 @@ E-Mail: linguaflowai@gmail.com
 
 ## 2. Grundprinzip
 
-LinguaFlow AI betreibt keinen eigenen Server. Ich als Entwickler erhalte keine Lerndaten, keine Eingaben, keine Sprachaufnahmen und keine API-Schlüssel. Alle Daten, die in der App entstehen, liegen auf deinem Gerät.
+LinguaFlow AI betreibt keinen eigenen Server. Ich als Entwickler erhalte keine Lerndaten, keine Eingaben, keine Sprachaufnahmen und keine API-Schlüssel. Die einzige Ausnahme sind Meldungen, die du selbst absendest (siehe Abschnitt 6). Alle Daten, die in der App entstehen, liegen auf deinem Gerät, soweit diese Erklärung nichts anderes beschreibt.
 
 ## 3. Mindestalter
 
@@ -49,22 +49,39 @@ Bitte sprich deshalb bei Sprachaufnahmen nichts Privates ein und gib keine pers�
 
 Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung der von dir gewählten Funktion).
 
-## 6. Käufe über Google Play
+## 6. Inhalte melden
+
+Du kannst in der App Inhalte melden, zum Beispiel fehlerhafte oder unangemessene KI-Antworten. Wenn du eine Meldung absendest, werden folgende Angaben an ein Google-Formular übertragen, dessen Antworten ich erhalte:
+
+- der gemeldete, angezeigte Text
+- der Bereich der App
+- die Lernsprache
+- die App-Version
+
+Der angezeigte Text kann auch Angaben enthalten, die du selbst eingegeben hast. Melde deshalb keine Inhalte mit persönlichen oder vertraulichen Angaben. Ohne dein Absenden wird keine Meldung übertragen.
+
+Anbieter des Formulars ist Google. Dabei fallen bei Google technische Verbindungsdaten wie deine IP-Adresse sowie der Zeitpunkt der Meldung an. Google kann Daten außerhalb der EU verarbeiten, auch in den USA.
+
+Ich nutze die Meldungen nur, um Fehler und unangemessene Inhalte zu prüfen und die App zu verbessern. Ich lösche sie, sobald sie bearbeitet sind, spätestens nach 12 Monaten.
+
+Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (mein berechtigtes Interesse, fehlerhafte und unangemessene Inhalte zu erkennen und zu beheben).
+
+## 7. Käufe über Google Play
 
 Die Freischaltung weiterer Sprachen läuft über Google Play Billing. Zahlungsdaten verarbeitet allein Google. Ich erhalte keine Zahlungsdaten, nur die Bestätigung, dass ein Kauf erfolgt ist.
 
-## 7. Android-Sicherung
+## 8. Android-Sicherung
 
 Wenn die automatische Android-Sicherung aktiv ist, können Einstellungen und Lernstände über dein Google-Konto gesichert werden. Der API-Schlüssel wird nicht gesichert.
 
-## 8. Keine Werbung, kein Tracking
+## 9. Keine Werbung, kein Tracking
 
 Die App enthält keine Werbung und keine Analyse- oder Trackingdienste. Google stellt mir als Entwickler über die Play Console zusammengefasste Statistiken zur Verfügung (zum Beispiel Installationen und Absturzraten). Diese erhebt Google selbst; ich erhalte daraus keine Angaben zu einzelnen Personen.
 
-## 9. Deine Rechte
+## 10. Deine Rechte
 
-Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht, dich bei einer Aufsichtsbehörde zu beschweren. Da ich selbst keine personenbezogenen Daten von dir speichere, beziehen sich diese Rechte vor allem auf die genannten Anbieter.
+Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht, dich bei einer Aufsichtsbehörde zu beschweren. Abgesehen von den Meldungen nach Abschnitt 6 speichere ich selbst keine Daten von dir, deshalb beziehen sich diese Rechte vor allem auf die genannten Anbieter. Die Meldungen enthalten weder deinen Namen noch deine E-Mail-Adresse, sodass ich sie dir in der Regel nicht zuordnen kann.
 
-## 10. Änderungen
+## 11. Änderungen
 
 Diese Erklärung kann angepasst werden, wenn sich die App ändert. Es gilt die jeweils veröffentlichte Fassung.
